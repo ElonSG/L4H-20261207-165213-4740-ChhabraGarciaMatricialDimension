@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Exponent zero yields the identity, and zero belongs to the generated additive submonoid. The restriction 0 < d excludes empty matrices. The proposed minimum is included in its own set.",
+      "clause": "source-claim",
+      "conclusion": "IsLeast requires a realizer in dimension three and proves that every positive realizing dimension is at least three. The equivalence for every exponent compares the whole semigroup.",
+      "definitions": "Membership in the exponent semigroup is integral entrywise precisely when each reduced rational denominator equals one. AddSubmonoid.closure supplies exactly the nonnegative sums of the four generators.",
+      "dependencies": "Rational matrix powers, rational denominator normalization, additive closure and IsLeast come from Mathlib. The trureturing result is cited separately as the witness for the candidate answer.",
+      "hypotheses": "d ranges over positive naturals, M over all d by d rational matrices and n over nonnegative integers. Matrix indices i,j range over Fin d.",
+      "nonvacuity": "The semigroup contains 0 and each of 5,7,16,18. Positive matrix sizes include 1,2 and 3, so IsLeast tests actual competitors as well as requiring a realizer in dimension 3.",
+      "quantifiers": "d ranges over positive naturals, M over all d by d rational matrices and n over nonnegative integers. Matrix indices i,j range over Fin d.",
+      "scope_and_credit": "Chhabra and Garcia asked for the exact minimum and gave bounds 3 through 5. The trureturing theorem matricial_dimension_eq_three supplies attainment in dimension three and its minimality.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4ccc7d5fe981e79b494391fba1ea3b9fffb6e705eedc5fd2e45705617802b9c1",
+  "repository": "lean4human/L4H-20261207-165213-4740-ChhabraGarciaMatricialDimension",
+  "reviewer_operation": "site-review-8DIrprqJhB7E043ySbYtrOGaZp05biqPhiXb7JWZ-XM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "§8, Problem 8.2, p. 14. See example (7.1) and the bounds following Problem 8.1. IsLeast requires a realizer in dimension three and proves that every positive realizing dimension is at least three. The equivalence for every exponent compares the whole semigroup. Membership in the exponent semigroup is integral entrywise precisely when each reduced rational denominator equals one. AddSubmonoid.closure supplies exactly the nonnegative sums of the four generators.",
+  "source_digest": "b60535d688c9ff210d20b7ba2de841e519054aeb18da58b7cb61186fb8dee06a",
+  "target_id": "proposition"
+}
